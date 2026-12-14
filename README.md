@@ -13,7 +13,7 @@ Một game chiến thuật đường sắt 3D dành cho một người chơi. Tr
 
 <p align="center"><strong>3 TUYẾN &nbsp;·&nbsp; 39 LƯỢT DỪNG &nbsp;·&nbsp; 27 ĐỊA DANH 3D &nbsp;·&nbsp; 36 CHẶNG</strong><br><sub>Chơi ngoại tuyến · Tiếng Việt / English · WebGL 2</sub></p>
 
-<p align="center"><a href="#phim"><img src="media/signals/ticket-reel.svg" width="273" alt="Xem phim hành trình"></a><br><sub><a href="#english">Read in English</a></sub></p>
+<p align="center"><a href="https://the-terminus.vercel.app/"><img src="media/signals/nav-board.svg" width="235" alt="Chơi The Terminus trên Vercel"></a> &nbsp; <a href="#phim"><img src="media/signals/ticket-reel.svg" width="273" alt="Xem phim hành trình"></a><br><sub><a href="#english">Read in English</a></sub></p>
 
 <a id="phim" name="phim"></a>
 
@@ -86,6 +86,8 @@ Muốn ngắm ngay? Vào **Kỷ niệm đường tàu → Vé mời → Thiên H
 <h2><picture><source media="(max-width: 640px)" srcset="media/signals/chapter-board-compact.svg"><img src="media/signals/chapter-board.svg" width="100%" alt="04 / Cổng lên tàu đã mở"></picture></h2>
 
 <p align="center"><a href="media/terminus-reel.mp4?raw=true"><img src="media/signals/ticket-reel.svg" width="273" alt="Xem phim hành trình có tiếng"></a></p>
+
+**[▶ Chơi The Terminus trên Vercel](https://the-terminus.vercel.app/)** · Không cần tài khoản. Nên chơi trên Chrome hoặc Edge máy tính có WebGL 2.
 
 Video quay từ ba cảnh chơi thật, ở các góc nhìn trong toa và ngoài đoàn tàu: **Vượt tầng mây → Biển gương → Hành trình dưới biển**.
 
